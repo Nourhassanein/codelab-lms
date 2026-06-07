@@ -1,0 +1,117 @@
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.search-box {
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+}
+
+.course-card {
+  border: none;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.course-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.course-card .card-body {
+  padding: 20px;
+}
+
+.course-card h5 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.course-card p {
+  color: #6b7280;
+  min-height: 70px;
+}
+
+.course-info {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.status-badge {
+  padding: 8px 12px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.toolbar-card {
+  border: none;
+  border-radius: 16px;
+}
+
+.view-btn {
+  min-width: 120px;
+}
+
+.table-card {
+  border: none;
+  border-radius: 16px;
+}
+
+.table thead th {
+  background: #f8fafc;
+  font-weight: 700;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.pagination-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-weight: 600;
+}
+
+.add-course-btn {
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-weight: 600;
+}
+
+.custom-modal .modal-content {
+  border: none;
+  border-radius: 18px;
+}
+
+.custom-modal .modal-header {
+  border-bottom: 1px solid #eee;
+}
+
+.custom-modal .modal-footer {
+  border-top: 1px solid #eee;
+}
+
+.form-control,
+.form-select {
+  border-radius: 10px;
+  min-height: 45px;
+}
+
+.course-image-thumb {
+  width: 70px;
+  height: 50px;
+  border-radius: 8px;
+  object-fit: cover;
+}
